@@ -15,9 +15,11 @@ const app = new App({
         }
     });
 
-    app.message('hi finn', async ({ message, say }) => {
+    app.message(/^(hi|hey|hello)\s+finn\b/i, async ({ message, context, say}) => {
+        const reply = context.matches?.[1] ?? 'hi';
+
         if (message.subtype === undefined) {
-            await say(`hi <@${message.user}>`);
+            await say(`${reply} <@${message.user}>!`);
         }
     });
 
