@@ -6,9 +6,9 @@ It greets anyone who joins the channel and can reply to the messages "hey finn" 
 It also has a /quote command where it picks from a random quote list and whispers it to you.
 
 ## How to use it
-Go to this link: https://hackclub.enterprise.slack.com/archives/C0CTWPK9L8K, or the #praneet-advent channel in the Hack Club slack.
+Go to this link: https://app.slack.com/client/E09V59WQY1E/C0CTWPK9L8K , or the #praneet-advent channel in the Hack Club slack.
 "#praneet-advent (Slack)" <praneet-advent-aaaaxrxawqgnhgo2joolfxeqcq@hackclub.org.slack.com>
-https://app.slack.com/client/E09V59WQY1E/C0CTWPK9L8K
+https://hackclub.enterprise.slack.com/archives/C0CTWPK9L8K
 
 ## Credits
 I followed the tutorials on advent.hackclub on how to make a slack bot, and I coded it on VSCode.
