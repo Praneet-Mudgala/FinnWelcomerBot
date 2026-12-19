@@ -2,7 +2,7 @@
 ## By Praneet Mudgala
 ## Made for Hack Club Advent Day 4
 This is a welcomer slack bot based on Finn from Adventure Time!
-It greets anyone who joins the channel and can reply to the messages "hey finn" "hi finn" and "hello finn" with differnet responses!
+It greets anyone who joins the channel and can reply to the messages "hey finn" "hi finn" and "hello finn" with different responses!
 It also has a /quote command where it picks from a random quote list and whispers it to you.
 
 ## How to use it
